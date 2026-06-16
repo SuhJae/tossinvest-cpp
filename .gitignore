@@ -1,0 +1,12 @@
+# Build output
+/build/
+**/vcpkg_installed/
+*.pdb
+.DS_Store
+.cache/
+compile_commands.json
+.claude/
+
+# Local credentials — never commit
+.env
+*.local.*

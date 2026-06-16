@@ -1,0 +1,14 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+# Re-find PUBLIC/PRIVATE deps so the consumer's link line is complete and so the
+# imported targets referenced inside tossinvestTargets.cmake actually exist.
+# cpr is a PRIVATE link dependency of the static toss::client archive, so it is
+# still required at link time (propagated as $<LINK_ONLY:cpr::cpr>).
+find_dependency(nlohmann_json)
+find_dependency(cpr)
+
+include("${CMAKE_CURRENT_LIST_DIR}/tossinvestTargets.cmake")
+
+check_required_components(tossinvest)

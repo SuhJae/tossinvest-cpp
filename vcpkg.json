@@ -1,0 +1,11 @@
+{
+  "name": "tossinvest",
+  "version": "0.1.0",
+  "description": "Toss Invest C++ client/model/state libraries (synchronous REST client for the Toss Securities Open API).",
+  "builtin-baseline": "2a5ea1e58fc6776ede8fd1470db0aea26ae320c4",
+  "dependencies": [
+    "nlohmann-json",
+    "cpr",
+    "catch2"
+  ]
+}
